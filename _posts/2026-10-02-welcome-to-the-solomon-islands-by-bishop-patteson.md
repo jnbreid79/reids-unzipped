@@ -3,7 +3,7 @@ title: "Zipper welcomed to the Solomon Islands by Bishop Patteson"
 date: 2026-10-02
 layout: post
 author: Jamie Reid
-location: Solomon Islands
+location: Shaw Point, Solomon Islands
 excerpt: "After arriving in the dark we were welcomed into the Solomon Islands with fresh fruit, vegetables and flowers before joining the celebrations of an Anglican festival."
 header:
   teaser: "/assets/images/gallery/2026-09/elaborate-dancing-at-the-festival.webp"
